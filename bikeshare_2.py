@@ -46,7 +46,6 @@ def get_filters():
     month = 'all'
     day = 'all'
 
-    # ... (inside get_filters) ...
     if filtering_choice == 'month':
         while True:
             month = input("Which month? (January, February, March, April, May, June) or 'all'?\n").lower()
@@ -63,7 +62,6 @@ def get_filters():
                 break
             else:
                 print("Invalid day. Please choose from Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, or 'all'.")
-# ...
 
     print('#'*50)
     return city, month, day
