@@ -2,7 +2,7 @@
 ### Date created
 The Project was created at 30 July 2025 and was finished and submitted at 31 July 2025. The branches and commits on the GitHub repository were created at 1st and 2nd of August.
 ### Project Title
-The Project Title is "Explore US Bikeshare Data".
+Explore US Bikeshare Data
 
 ### Description
 This Project makes analysis on a data about US Bikeshare. There are three American cities provided: Chicago, Newyork City, and Washignton.
