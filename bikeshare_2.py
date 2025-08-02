@@ -7,6 +7,13 @@ CITY_DATA = {
     'new york city': 'new_york_city.csv',
     'washington': 'washington.csv'
 }
+MONTH_NAMES = {
+    1: 'january', 2: 'february', 3: 'march', 4: 'april', 5: 'may', 6: 'june'
+}
+MONTH_NUMBERS = {
+    'january': 1, 'february': 2, 'march': 3, 'april': 4, 'may': 5, 'june': 6
+}
+DAY_NAMES = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday']
 
 def get_filters():
     """
@@ -42,14 +49,16 @@ def get_filters():
     if filtering_choice == 'month':
         while True:
             month = input("Which month? (January, February, March, April, May, June) or 'all'?\n").lower()
-            if month in ['january', 'february', 'march', 'april', 'may', 'june', 'all']:
+            # MODIFIED LINE: Used MONTH_NUMBERS for validation
+            if month in MONTH_NUMBERS or month == 'all':
                 break
             else:
                 print("Invalid month. Please choose from January, February, March, April, May, June, or 'all'.")
     elif filtering_choice == 'day':
         while True:
             day = input("Which day of the week? (Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday) or 'all'?\n").lower()
-            if day in ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'all']:
+            # MODIFIED LINE: Used DAY_NAMES for validation
+            if day in DAY_NAMES or day == 'all':
                 break
             else:
                 print("Invalid day. Please choose from Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, or 'all'.")
@@ -176,6 +185,10 @@ def trip_duration_stats(df):
 def user_stats(df, city):
     """Displays statistics on bikeshare users (user types, gender, and birth year)."""
 
+    if df.empty:
+        print("No data to analyze after filters have been applied.")
+        print('#'*50)
+        return
     print('\nCalculating User Stats...\n')
     start_time = time.time()
 
@@ -239,7 +252,6 @@ def display_raw_data(df):
         print(df.iloc[i:i+5])
         i += 5
 
-
 def main():
     """
     Main function to run the bikeshare data exploration script.
@@ -256,7 +268,7 @@ def main():
         station_stats(df)
         trip_duration_stats(df)
         user_stats(df, city)
-        display_raw_data(df)
+        #display_raw_data(df)
 
         restart = input('\nWould you like to restart the analysis? Enter yes or no.\n')
         if restart.lower() != 'yes':
