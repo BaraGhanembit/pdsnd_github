@@ -187,6 +187,10 @@ def trip_duration_stats(df):
 def user_stats(df, city):
     """Displays statistics on bikeshare users (user types, gender, and birth year)."""
 
+    if df.empty:
+        print("No data to analyze after filters have been applied.")
+        print('#'*50)
+        return
     print('\nCalculating User Stats...\n')
     start_time = time.time()
 
