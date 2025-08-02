@@ -22,4 +22,4 @@ Original repository from Udacity: https://github.com/udacity/pdsnd_github.
 Link to the website that contains the original dataset: https://www.motivateco.com/.
 And thanks to our teacher Mr.Rchard Kalehoff: https://www.linkedin.com/in/richardkalehoff/ who teached us how to use git github.
 Another thanks to the very good platform Udacity for providing this learning content in a professional matter.
-Final thanks to PLwG who gave us a grant to this course.
+Final thanks to PLwG who gave us a grant PDSND.
