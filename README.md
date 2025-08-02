@@ -1,17 +1,25 @@
->**Note**: Please **fork** the current Udacity repository so that you will have a **remote** repository in **your** Github account. Clone the remote repository to your local machine. Later, as a part of the project "Post your Work on Github", you will push your proposed changes to the remote repository in your Github account.
 
 ### Date created
-Include the date you created this project and README file.
-
+The Project was created at 30 July 2025 and was finished and submitted at 31 July 2025.
 ### Project Title
-Replace the Project Title
+The Project Title is "Explore US Bikeshare Data".
 
 ### Description
-Describe what your project is about and what it does
+This Project makes analysis on a data about US Bikeshare. There are three American cities provided: Chicago, Newyork City, and Washignton.
+This analysis includes:
+* Statistics on the most frequent times of travel.
+* Statistics on the most popular stations and trip.
+* Statistics on the total and average trip duration.
+* Statistics on bikeshare users (user types, gender, and birth year).
+* Displaying raw data if the user wants.
 
 ### Files used
-Include the files used
+- bikeshare_2.py: The codeing files.
+- chicago.csv, new_york_city.csv, washington.csv: Datasets for this project. Each files represents the data of the city with its name.
 
 ### Credits
-It's important to give proper credit. Add links to any repo that inspired you or blogposts you consulted.
-
+Original repository from Udacity: https://github.com/udacity/pdsnd_github.
+Link to the website that contains the original dataset: https://www.motivateco.com/.
+And thanks to our teacher Mr.Rchard Kalehoff: https://www.linkedin.com/in/richardkalehoff/ who teached us how to use git github.
+Another thanks to the very good platform Udacity for providing this learning content in a professional matter.
+Final thanks to PLwG who gave us a grant to this course.
